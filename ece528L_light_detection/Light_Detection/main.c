@@ -30,12 +30,9 @@
 // Enable printf output for debugging
 #define DEBUG_ACTIVE 1
 
-// Initial light threshold; adjust after testing
-// Stop the motors below this light level
-#define MIN_LUX_THRESHOLD 100.0
+#define MIN_LUX_THRESHOLD 500.0
+#define MAX_MEASURED_LUX 83865.60
 
-// Temporary value—replace with the maximum lux measured during hardware testing
-#define MAX_MEASURED_LUX 10000.0
 
 // Motor duty-cycle limits: 20% minimum and 70% maximum
 #define MIN_MOTOR_DUTY_CYCLE 3000
